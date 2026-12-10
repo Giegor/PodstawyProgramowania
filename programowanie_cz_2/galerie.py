@@ -40,3 +40,8 @@ for g in galerie_sort_miasta:
 galerie_sort_powierzchnie = list(sorted(galerie, key = lambda x: sum([l[0] * l[1] for l in x.lokale]), reverse = True))
 for g in galerie_sort_powierzchnie:
     print(g.kraj, g.miasto, g.lokale)
+
+#Zadanie 2.5. Posortuj galerie po długości nazwy miasta
+galerie_sort_dl_miasta = list(sorted(galerie, key = lambda x: (len(x.miasto), x.miasto)))
+for g in galerie_sort_dl_miasta:
+    print(g.kraj, g.miasto, g.lokale)
